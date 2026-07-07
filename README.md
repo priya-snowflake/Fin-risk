@@ -56,12 +56,4 @@ sequenceDiagram
 - Chart.js (Data Visualization)
 - Phosphor Icons (Iconography)
 
-## Getting Started
 
-To view the application locally:
-1. Clone the repository.
-2. Open the project folder.
-3. Start a local server (e.g., using Python: `python -m http.server`, or Node: `npx http-server`).
-4. Navigate to `http://localhost:8000` (or the port specified by your local server) in your browser.
-
-*(Note: Running a local server is recommended to bypass CORS restrictions when fetching the `data.json` file.)*
