@@ -1,0 +1,53 @@
+{
+    "kpis": {
+        "var": {
+            "value": 1450000,
+            "change": -0.025
+        },
+        "exposure": {
+            "value": 45000000,
+            "change": 0.012
+        },
+        "beta": {
+            "value": 1.15,
+            "change": -0.02
+        }
+    },
+    "chartData": {
+        "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "var": [1200000, 1350000, 1280000, 1420000, 1500000, 1450000, 1380000, 1550000, 1600000, 1520000, 1480000, 1450000],
+        "volatility": [12.5, 14.2, 13.8, 15.5, 16.2, 15.0, 14.5, 17.0, 18.5, 16.8, 15.2, 14.8]
+    },
+    "riskFactors": [
+        {
+            "name": "Global Tech Equities",
+            "type": "Market Risk",
+            "exposure": 12500000,
+            "impact": 18.5
+        },
+        {
+            "name": "US Interest Rates",
+            "type": "Interest Rate Risk",
+            "exposure": 8200000,
+            "impact": 12.2
+        },
+        {
+            "name": "European Real Estate",
+            "type": "Sector Risk",
+            "exposure": 5400000,
+            "impact": 8.4
+        },
+        {
+            "name": "Emerging Markets Energy",
+            "type": "Geopolitical Risk",
+            "exposure": 3800000,
+            "impact": 15.7
+        },
+        {
+            "name": "Corporate High Yield",
+            "type": "Credit Risk",
+            "exposure": 6100000,
+            "impact": 4.2
+        }
+    ]
+}

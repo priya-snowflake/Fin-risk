@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Risk Dashboard</title>
+    <!-- Modern Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="ph-fill ph-chart-polar"></i>
+                <h2>RiskVisor</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i class="ph ph-squares-four"></i> Dashboard</a>
+                <a href="#" class="nav-item"><i class="ph ph-chart-line-up"></i> Exposure</a>
+                <a href="#" class="nav-item"><i class="ph ph-warning-circle"></i> VaR Analysis</a>
+                <a href="#" class="nav-item"><i class="ph ph-clock-counter-clockwise"></i> History</a>
+                <a href="#" class="nav-item"><i class="ph ph-gear"></i> Settings</a>
+            </nav>
+            
+            <div class="user-profile">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <p class="name">Jane Doe</p>
+                    <p class="role">Risk Manager</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search portfolios, assets...">
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn"><i class="ph ph-bell"></i><span class="badge">3</span></button>
+                    <button class="primary-btn"><i class="ph ph-download-simple"></i> Export Report</button>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <div class="page-title">
+                    <h1>Portfolio Overview</h1>
+                    <p>Real-time risk metrics and market exposure</p>
+                </div>
+
+                <!-- KPI Grid -->
+                <div class="kpi-grid">
+                    <div class="kpi-card glass">
+                        <div class="kpi-header">
+                            <span class="title">Total Value at Risk (1D, 95%)</span>
+                            <div class="icon-wrapper red"><i class="ph ph-trend-down"></i></div>
+                        </div>
+                        <h2 class="value" id="kpi-var">$0.00</h2>
+                        <div class="trend negative">
+                            <i class="ph ph-arrow-down-right"></i> <span id="kpi-var-change">0.0%</span> vs last week
+                        </div>
+                    </div>
+                    
+                    <div class="kpi-card glass">
+                        <div class="kpi-header">
+                            <span class="title">Total Exposure</span>
+                            <div class="icon-wrapper blue"><i class="ph ph-wallet"></i></div>
+                        </div>
+                        <h2 class="value" id="kpi-exposure">$0.00</h2>
+                        <div class="trend positive">
+                            <i class="ph ph-arrow-up-right"></i> <span id="kpi-exposure-change">0.0%</span> vs last week
+                        </div>
+                    </div>
+
+                    <div class="kpi-card glass">
+                        <div class="kpi-header">
+                            <span class="title">Portfolio Beta</span>
+                            <div class="icon-wrapper purple"><i class="ph ph-scales"></i></div>
+                        </div>
+                        <h2 class="value" id="kpi-beta">0.00</h2>
+                        <div class="trend neutral">
+                            <i class="ph ph-minus"></i> <span id="kpi-beta-change">0.00</span> change
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Chart and List Area -->
+                <div class="dashboard-grid">
+                    <!-- Chart Section -->
+                    <div class="chart-section glass">
+                        <div class="section-header">
+                            <h3>Historical Volatility vs VaR</h3>
+                            <div class="time-filters">
+                                <button class="filter-btn">1W</button>
+                                <button class="filter-btn active">1M</button>
+                                <button class="filter-btn">3M</button>
+                                <button class="filter-btn">1Y</button>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="riskChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Risk Factors Section -->
+                    <div class="risk-factors-section glass">
+                        <div class="section-header">
+                            <h3>Top Risk Contributors</h3>
+                            <button class="icon-btn small"><i class="ph ph-dots-three"></i></button>
+                        </div>
+                        <div class="factor-list" id="factor-list">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
